@@ -1,3 +1,73 @@
+# Customer Churn Prediction – Interconnect
+## Machine Learning Project
+
+✅ Description
+Interconnect, a telecommunications provider, aims to anticipate customer churn in order to offer incentives (such as discounts and special plans) before customers leave the service.
+To achieve this, a predictive model was developed to identify customers with a high probability of canceling their contracts.
+
+The project includes exploratory data analysis, extensive data cleaning, feature engineering, and comparison of multiple machine learning models.
+
+✅ Project Objective
+Build a classification model to predict whether a customer will churn, improving the company’s customer retention strategy.
+
+✅ Interconnect Services (Dataset Context)
+The company provides:
+  - Landline phone services
+  - Internet services (DSL or fiber optic)
+  - Online security
+  - Antivirus software
+  - Online backup
+  - TV and movie streaming
+  - Technical support
+  - Monthly payment options or 1–2 year contracts (This variety of services directly influences customer behavior and their likelihood of churn).
+
+✅ Technologies Used
+
+  -  Python
+  -  Pandas
+  -  NumPy
+  -  Matplotlib
+  -  Seaborn
+  -  Scikit-learn
+  -  LightGBM
+
+✅ Project Workflow
+1. Data Loading and Integration
+The original datasets were separated into multiple tables (contract, personal, internet, phone).
+They were merged using customerID to create a single consolidated DataFrame.
+
+2. Data Cleaning and Preparation
+   - Data type correction
+   - Handling missing values
+   - Numerical feature scaling
+   - Categorical variable encoding
+   - Duplicate and consistency checks
+
+3. Feature Engineering
+A key feature was created:
+✔ contract_duration_days → difference between contract start and end dates.
+This feature significantly improved the model’s ability to learn meaningful patterns.
+
+4. Modeling
+Multiple models were trained and evaluated:
+  - Logistic Regression
+  - Decision Tree
+  - Random Forest
+  - LightGBM (final model)
+
+5. Evaluation
+The primary evaluation metric was AUC-ROC, complemented by Accuracy and overfitting analysis.
+
+✅ Results
+
+- Final selected model: LightGBM
+AUC-ROC: 0.9280
+Accuracy: 0.8910
+- No signs of overfitting were detected
+- The model significantly outperformed baseline approaches
+- The project highlighted that improving dataset quality (not only tuning hyperparameters) is crucial for achieving strong model performance
+
+
 # Predicción de Cancelación de Clientes (Churn) – Interconnect
 ## Proyecto de Machine Learning
 
